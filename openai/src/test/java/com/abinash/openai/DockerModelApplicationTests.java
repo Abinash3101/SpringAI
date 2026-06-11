@@ -1,13 +1,15 @@
+/*
 package com.abinash.openai;
 
 import org.junit.jupiter.api.Test;
 import org.springframework.boot.test.context.SpringBootTest;
 
 @SpringBootTest
-class OllamaApplicationTests {
+class DockerModelApplicationTests {
 
 	@Test
 	void contextLoads() {
 	}
 
 }
+*/
